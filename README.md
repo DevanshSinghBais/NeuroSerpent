@@ -7,6 +7,21 @@ NeuroSerpent is an AI agent that learns to play the classic Snake game through *
 The objective is simple: teach an agent to navigate, collect food, avoid collisions, and maximize its survival through repeated interactions with the environment.
 
 ---
+## 🎮 Demo Preview
+
+Watch **NeuroSerpent** in action!
+
+An autonomous Snake-playing agent that learns to navigate the environment, collect food, and avoid collisions using Deep Reinforcement Learning.
+
+**Training Demonstration**
+
+<!-- Upload NeuroSerpent-demo.mp4 here using drag and drop -->
+https://github.com/user-attachments/assets/9b6e59a0-5556-4fc0-a22b-d9aa4029c531
+
+---
+
+
+
 
 ## 🧠 Core Concepts
 
